@@ -1,0 +1,7 @@
+**COPY THESE IN YOUR ".env" FILE!**
+
+<hr/>
+
+NOCAPTCHA_SITEKEY=null
+
+NOCAPTCHA_SECRET=null
